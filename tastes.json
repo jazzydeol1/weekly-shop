@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "staples": [
   "M&S southern fried chicken burgers",
   "Unearthed Spanish potato & onion tortilla",
@@ -13,7 +13,9 @@
   "M&S mozzarella sticks",
   "Ocado British pork sausages (swap)"
  ],
- "noThanks": [],
+ "noThanks": [
+  "Ocado British parsnips"
+ ],
  "likes": [
   "Salmon (5 of the last 6 shops)",
   "Mexican nights (Gran Luchito tacos, black beans, chipotle)",
@@ -34,10 +36,14 @@
   "2026-11-19: Wednesday run (fired late, Thu 19 Nov). Sat 21 Nov shop already approved and in the trolley, so no new plan. No new votes since 15 Nov; nothing new to learn. Ocado was logged out in Chrome.",
   "2026-11-23: plan for Sat 28 Nov built in chat with Jas (the Monday task hadn't produced one). The 21 Nov order came to £147.53; Pam added Charlie Bigham cottage pie, Pizza Express pizzas, Spice Tailor butter chicken and a pasta sauce on Ocado. No new votes to learn from. Salmon rested this week. 10-shop average now £124.64.",
   "2026-11-29: learned from 28 Nov approval (Pam, 26 Nov): roast + pies both, garlic prawn linguine, no veggie night; all 5 picks approved. Pancake bites 'keep' → staples; butter chicken and mozzarella sticks 'now and then'. Plan for Sat 5 Dec built in a cloud chat without Ocado access, so prices come from recent orders; live prices and offers get checked Wednesday.",
-  "4 Dec 2026: 5 Dec shop filled on Fri morning (Wed run missed). Pam approved A on all 4 dinners (salmon, chicken tikka thighs, lamb meatball spaghetti, fish & chips) and added M&S lemon & herb chicken flatties, Tideford dhal soup, G&B 85%. Pam had put in herself: Innocent apple juice, blackberries, Parmigiano, Finnebrogue sausages, M&S fajita chicken mini fillets, Magnum Bonbon, M&S croissants. Tried: Bigham Thai curry and Pieminister pies = keep (staples), Ocado sausage swap = now and then."
+  "4 Dec 2026: 5 Dec shop filled on Fri morning (Wed run missed). Pam approved A on all 4 dinners (salmon, chicken tikka thighs, lamb meatball spaghetti, fish & chips) and added M&S lemon & herb chicken flatties, Tideford dhal soup, G&B 85%. Pam had put in herself: Innocent apple juice, blackberries, Parmigiano, Finnebrogue sausages, M&S fajita chicken mini fillets, Magnum Bonbon, M&S croissants. Tried: Bigham Thai curry and Pieminister pies = keep (staples), Ocado sausage swap = now and then.",
+  "6 Dec 2026: learned from the 5 Dec votes: fish split 2–2 (Pam + Jas salmon, kids fish pie), chicken tikka won 3–1, lamb meatballs won (Rajan tuna bake), fish & chips won (Rajan also pizza). Jas: clementines thumbs up, parsnips thumbs down. Notes: Jas asked for real meatballs. The 6 Dec order (£148.68, delivered Sun 6 Dec 8–9am) differed a lot from the trolley: Pam added sea bass, Oakham Gold chicken breasts, paneer + Gymkhana butter masala, Kerrygold x2, cherries, M&S Med veg, Cathedral mini cheeses, a second tortilla; cod, burgers, buns, mushy peas, chicken thighs, tikka paste, milk, rice, spaghetti and tinned tomatoes didn't go through. New rules from Jas (4 Dec): Costco cupboard items never in the shop; free range/high-meat meat only; prefer Yuka 50+. M&S southern fried chicken burgers left out of regulars because of the meat rule."
  ],
  "requests": [
-  "Fish pie (Rajan, 23 Nov) — offered 5 Dec"
+  "Fish pie (Rajan and Ria, asked twice)",
+  "Real homemade meatballs (Jas)",
+  "A pasta night (Ria)",
+  "Pizza night (Rajan) — only when Pizza Express is on offer"
  ],
  "notes": [
   "Rajan: no aubergine, courgette, peppers or mushrooms; more potatoes (11 Nov)",
